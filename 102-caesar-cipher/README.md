@@ -1,28 +1,41 @@
-# 102 — Caesar Cipher
+# Program 102: Caesar Cipher
 
-Week 2, Information Security Lab. From the email "WEEK 2 Caesar Cipher", 8 December 2026. Files uploaded unchanged.
+> Lab 2, Information Security (CSIS2022 + CSIS2021 Lab), written by Muhammad Mikran.
 
 ## What it does
 
-`task1.py` encrypts and decrypts with a Caesar cipher, shift 4. It has an encrypt function and a decrypt function that calls encrypt with a negative shift. The demo encrypts "MuhammadMikran".
+Encrypts and decrypts text with a Caesar cipher, shifting each letter by a fixed number.
 
-`task2.py` encrypts with a Caesar cipher, shift 5. It handles lower case and upper case separately. The demo encrypts "mikran" and "MIKRAN".
+- `task1.py` encrypts and decrypts with shift 4. It has an encrypt function and a decrypt function that calls encrypt with a negative shift. The demo encrypts "MuhammadMikran".
+- `task2.py` encrypts with shift 5. It handles lower case and upper case letters separately. The demo encrypts "mikran" and "MIKRAN".
 
-## How to run
+## Concepts used
 
-```
-python3 task1.py
-python3 task2.py
-```
+- Caesar cipher, shifting each letter by a fixed number
+- Wrapping around the alphabet with modulo 26 (`% 26`)
+- Upper case letters from A to Z, lower case letters from a to z
+- Decryption as encryption with a negative shift
+- The `if __name__ == "__main__":` guard
 
 ## Sample run
 
 ```
+$ python3 task1.py
 Caesar Cipher: MuhammadMikran Encrypted: QyleqqehQmover Decrypted: MuhammadMikran
+
+$ python3 task2.py
 Original 1: mikran
 Original 2: MIKRAN
 encrypted: rnpwfs
 ENCRYPTED: RNPWFS
+```
+
+## How to run
+
+```
+cd 102-caesar-cipher
+python3 task1.py
+python3 task2.py
 ```
 
 ## What I learned
