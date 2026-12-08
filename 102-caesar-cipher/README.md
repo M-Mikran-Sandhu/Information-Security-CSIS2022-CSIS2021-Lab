@@ -1,6 +1,6 @@
 # 102 — Caesar Cipher
 
-Week 2, Information Security Lab. From the email "WEEK 2 Caesar Cipher", 8 December 2026, from MMH. Files uploaded unchanged.
+Week 2, Information Security Lab. From the email "WEEK 2 Caesar Cipher", 8 December 2026. Files uploaded unchanged.
 
 ## What it does
 
