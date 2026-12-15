@@ -1,43 +1,23 @@
 # Program 102: Caesar Cipher
 
-> Lab 2, Information Security (CSIS2022 + CSIS2021 Lab), written by Muhammad Mikran.
+These programs shift letters by a number of places in the alphabet.
 
-## What it does
+## Files
 
-Encrypts and decrypts text with a Caesar cipher, shifting each letter by a fixed number.
+- `task1.py` shifts the example `MuhammadMikran` by 4, then shifts it back to decrypt it.
+- `task2.py` shifts lowercase and uppercase examples by 5.
 
-- `task1.py` encrypts and decrypts with shift 4. It has an encrypt function and a decrypt function that calls encrypt with a negative shift. The demo encrypts "MuhammadMikran".
-- `task2.py` encrypts with shift 5. It handles lower case and upper case letters separately. The demo encrypts "mikran" and "MIKRAN".
+Both scripts use modulo 26 so the shift wraps around the alphabet. The examples use letters; punctuation and numbers are not handled as letters by these simple programs.
 
-## Concepts used
+## Run
 
-- Caesar cipher, shifting each letter by a fixed number
-- Wrapping around the alphabet with modulo 26 (`% 26`)
-- Upper case letters from A to Z, lower case letters from a to z
-- Decryption as encryption with a negative shift
-- The `if __name__ == "__main__":` guard
+Run these commands from this folder:
 
-## Sample run
-
-```
-$ python3 task1.py
-Caesar Cipher: MuhammadMikran Encrypted: QyleqqehQmover Decrypted: MuhammadMikran
-
-$ python3 task2.py
-Original 1: mikran
-Original 2: MIKRAN
-encrypted: rnpwfs
-ENCRYPTED: RNPWFS
-```
-
-## How to run
-
-```
-cd 102-caesar-cipher
+```bash
 python3 task1.py
 python3 task2.py
 ```
 
 ## What I learned
 
-A Caesar cipher shifts each letter by a fixed number, wrapping around at the end of the alphabet. Upper case letters wrap from A to Z, lower case letters wrap from a to z. Decryption is encryption with the shift reversed.
+A Caesar cipher changes each letter by a fixed shift. I can decrypt by applying the opposite shift. The `% 26` part wraps the result back to the start of the alphabet.
