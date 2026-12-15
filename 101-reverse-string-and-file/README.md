@@ -1,55 +1,24 @@
 # Program 101: Reverse a String and a File
 
-> Lab 1, Information Security (CSIS2022 + CSIS2021 Lab), written by Muhammad Mikran.
+This lab has two small programs for reversing text.
 
-## What it does
+## Files
 
-Reverses a string, and reverses the whole contents of a text file.
+- `reverse_str.py` reverses the example string `Hello Alpha` using `s[::-1]`.
+- `File_Read.py` reads all the text in `input.txt`, reverses it, and saves it in `output.txt`.
+- `input.txt` is the text used by the file program. Running the program replaces `output.txt`.
 
-- `reverse_str.py` reverses the string "Hello Alpha" with Python slicing (`s[::-1]`) and prints the original and the reversed string.
-- `File_Read.py` reads `input.txt`, reverses its whole contents with the same `reverse_str` function, and writes the result to `output.txt`.
+The file program reverses every character, including spaces and line breaks.
 
-`input.txt` contains:
+## Run
 
-```
-HELLO ALPHA
-Mikran here
-```
+Run these commands from this folder:
 
-`output.txt` contains the reversed file, character by character, including the line breaks:
-
-```
-ereh narkiM
-AHPLA OLLEH
-```
-
-## Concepts used
-
-- String reversal with slicing (`s[::-1]`)
-- A reusable function, `reverse_str(s)`, used by both programs
-- Reading a whole text file with `open(i_file, 'r')` and `file.read()`
-- Writing a text file with `open(o_file, 'w')` and `file.write()`
-- The `if __name__ == "__main__":` guard
-
-## Sample run
-
-```
-$ python3 reverse_str.py
-Original String:  Hello Alpha
-Reversed String:  ahplA olleH
-
-$ python3 File_Read.py
-Done. Reversed text saved as output.txt
-```
-
-## How to run
-
-```
-cd 101-reverse-string-and-file
+```bash
 python3 reverse_str.py
 python3 File_Read.py
 ```
 
 ## What I learned
 
-Reversing a string in Python is one slice, `s[::-1]`. Reversing a whole file is the same idea applied to the text read from the file, so the line breaks reverse too, which is why `output.txt` starts with blank lines.
+The slice `s[::-1]` gives the characters in reverse order. I can use the same function on text read from a file, then write the result to another file.
