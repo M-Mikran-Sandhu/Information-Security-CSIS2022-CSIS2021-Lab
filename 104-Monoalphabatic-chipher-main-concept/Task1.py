@@ -26,7 +26,7 @@ def decrypt(cipher_text):
     return plain_text
 
 if __name__ == "__main__":
-    text = "Mikran"
+    text = "Mikran Alpha"
     encrypted_text = encrypt(text)
     print(encrypted_text)
     print(decrypt(encrypted_text))
